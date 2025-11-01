@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Temperatura</title>
+    <link rel="stylesheet" href="stylo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="container">
+        <form id="search">
+            <i class="fa-solid fa-location-dot"></i>
+            <input type="search" name="location" id="location" placeholder="Digite a cidade, país (ex: São Paulo, Brasil)" required>
+            <button type="submit">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Buscar
+            </button>
+        </form>
+        <div>
+            
+        </div>
+        <div id="weather">
+            <h1 id="title">Graus</h1>
+            <div id="temperature-display">
+                <span id="temp-value" class="temperature">--</span>
+                <span class="unit">°C</span>
+            </div>
+            <div id="weather-icon" class="weather-icon">
+                <i class="fas"></i>
+            </div>
+            <p id="description"></p>
+            <p id="weather-description" class="weather-text"></p>
+        </div>
+        <div id="temp-options">
+            <form id="change-temp-unit">
+                <div class="unit-option">
+                    <input type="radio" name="temp_unit" id="celsius" checked>
+                    <label for="celsius">Celsius (°C)</label>
+                </div>
+                <div class="unit-option">
+                    <input type="radio" name="temp_unit" id="fahrenheit">
+                    <label for="fahrenheit">Fahrenheit (°F)</label>
+                </div>
+            </form>
+        </div>
+      <script src="script.js"></script>
+</body>
+</html>
